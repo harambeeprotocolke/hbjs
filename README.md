@@ -1,17 +1,17 @@
-# @harambee/sdk — JavaScript/TypeScript SDK for Harambee Protocol
+# @harambeeprotocolke/sdk — JavaScript/TypeScript SDK for Harambee Protocol
 
 Official JavaScript/TypeScript client library for the [Harambee Protocol](https://github.com/harambeeprotocolke).
 
 ## Install
 
 ```bash
-npm install @harambee/sdk
+npm install @harambeeprotocolke/sdk
 ```
 
 ## Quick Start
 
 ```typescript
-import { HarambeeClient } from "@harambee/sdk";
+import { HarambeeClient } from "@harambeeprotocolke/sdk";
 
 const client = new HarambeeClient("https://node.harambee.net");
 
@@ -104,7 +104,7 @@ value before returning. An absent key is a valid non-inclusion proof
 ### Retry helper
 
 ```typescript
-import { submitWithRetry } from "@harambee/sdk";
+import { submitWithRetry } from "@harambeeprotocolke/sdk";
 
 const { id, committed } = await submitWithRetry(
   client,
@@ -135,7 +135,7 @@ When retrying one logical submission yourself, reuse `request_id` in the request
 ## Browser Usage
 
 ```typescript
-import { HarambeeClient } from "@harambee/sdk";
+import { HarambeeClient } from "@harambeeprotocolke/sdk";
 
 // For nodes with valid TLS certs (Let's Encrypt)
 const client = new HarambeeClient("https://node.harambee.net");

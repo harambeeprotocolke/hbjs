@@ -1,8 +1,8 @@
 /**
- * @harambee/sdk — Official JavaScript/TypeScript SDK for the Harambee Protocol
+ * @harambeeprotocolke/sdk — Official JavaScript/TypeScript SDK for the Harambee Protocol
  *
  * Usage:
- *   import { HarambeeClient } from "@harambee/sdk";
+ *   import { HarambeeClient } from "@harambeeprotocolke/sdk";
  *
  *   const client = new HarambeeClient("https://node.harambee.net");
  *

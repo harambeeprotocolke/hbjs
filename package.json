@@ -1,5 +1,5 @@
 {
-  "name": "@harambee/sdk",
+  "name": "@harambeeprotocolke/sdk",
   "version": "0.1.0",
   "description": "Harambee Protocol JavaScript/TypeScript SDK",
   "type": "module",
